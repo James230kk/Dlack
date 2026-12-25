@@ -1,0 +1,6 @@
+{
+  "name": "Dlack",
+  "description": "تطبيق تواصل اجتماعي عربي بالوضع الداكن يضم القصص والمنشورات والريلز والرسائل المباشرة والإشعارات والملف الشخصي والإعدادات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

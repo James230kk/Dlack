@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Dlack</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_discover">اكتشاف</string>
+    <string name="nav_reels">ريلز</string>
+    <string name="nav_marketplace">السوق</string>
+    <string name="nav_messages">الرسائل</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="nav_notifications">الإشعارات</string>
+
+    <!-- Auth -->
+    <string name="auth_headline">مساحتك الخاصة للتواصل والإبداع</string>
+    <string name="auth_subtitle">شارك القصص والمنشورات والريلز وتواصل فوراً مع مجتمعك العربي في تجربة داكنة هادئة.</string>
+    <string name="auth_google_button">تسجيل الدخول بحساب Google</string>
+    <string name="auth_privacy_note">بياناتك محمية ومزامنة عبر حسابك الشخصي فقط.</string>
+
+    <!-- Home -->
+    <string name="story_add_label">ستوري</string>
+    <string name="story_placeholder_1">خالد</string>
+    <string name="story_placeholder_2">سارة</string>
+    <string name="story_placeholder_3">نورة</string>
+    <string name="composer_prompt">شارك شيئاً مع المجتمع...</string>
+    <string name="empty_feed_title">لا توجد منشورات بعد. كن أول من ينشر!</string>
+    <string name="empty_feed_subtitle">اضغط على زر الإضافة بالأعلى لمشاركة أول لحظة لك مع الجميع.</string>
+    <string name="story_empty_placeholder">لا توجد قصة نشطة من %1$s حالياً.</string>
+
+    <!-- Discover -->
+    <string name="discover_search_hint">ابحث عن منشورات...</string>
+    <string name="trending_reels_title">ريلز رائجة</string>
+    <string name="explore_section_title">اكتشف</string>
+    <string name="discover_empty_results">لا توجد نتائج</string>
+    <string name="discover_empty_hint">جرّب البحث بكلمة أخرى أو أضف منشوراً جديداً.</string>
+    <string name="discover_reel_placeholder">ريلز</string>
+
+    <!-- Reels -->
+    <string name="reels_creator_default">MOKILLER COMPANY</string>
+    <string name="reels_creator_initial">M</string>
+    <string name="reels_empty_hint">اضغط على + لإضافة أول ريلز لك</string>
+    <string name="reels_default_sound">صوت أصلي • Dlack</string>
+
+    <!-- Messages -->
+    <string name="messages_empty_title">لا محادثات بعد.</string>
+    <string name="messages_start_button">ابدأ محادثة</string>
+    <string name="messages_new_chat">محادثة جديدة</string>
+    <string name="messages_group_chat">مجموعة جديدة أو جهات الاتصال</string>
+    <string name="messages_input_hint">اكتب رسالة...</string>
+    <string name="messages_no_users">لا يوجد مستخدمون آخرون بعد.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_empty_title">لا إشعارات بعد</string>
+    <string name="notifications_empty_subtitle">ستظهر هنا الإعجابات والتعليقات والرسائل الجديدة فور وصولها.</string>
+
+    <!-- Profile -->
+    <string name="profile_default_name">تو يكس</string>
+    <string name="profile_default_initial">ت</string>
+    <string name="profile_posts">منشور</string>
+    <string name="profile_followers">متابع</string>
+    <string name="profile_following">متابِع</string>
+    <string name="profile_edit">تعديل الملف الشخصي</string>
+    <string name="profile_empty_grid">لم تنشر أي محتوى بعد</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_dark_theme">الثيم الداكن</string>
+    <string name="settings_dark_theme_sub">مفعّل دائماً</string>
+    <string name="settings_section_privacy">الخصوصية</string>
+    <string name="settings_read_receipts">إظهار حالة القراءة</string>
+    <string name="settings_online_status">إظهار \"متصل الآن\"</string>
+    <string name="settings_blocked_users">المستخدمون المحظورون</string>
+    <string name="settings_blocked_none">لا أحد</string>
+    <string name="settings_section_membership">العضوية</string>
+    <string name="settings_dlack_plus">+Dlack</string>
+    <string name="settings_dlack_plus_sub">شارات حصرية، جودة أعلى، وتجربة بلا قيود.</string>
+    <string name="settings_subscribe_now">اشترك الآن</string>
+    <string name="settings_plus_requested">تم تسجيل اهتمامك بنجاح</string>
+    <string name="settings_section_account">الحساب</string>
+    <string name="settings_connected_devices">الأجهزة المتصلة</string>
+    <string name="settings_this_device">هذا الجهاز</string>
+    <string name="settings_sign_out">تسجيل الخروج</string>
+
+    <!-- Common Actions & Dialogs -->
+    <string name="action_publish">نشر</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_send">إرسال</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_pick_photo">اختيار صورة</string>
+    <string name="action_follow">متابعة</string>
+    <string name="action_following">يتابع</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_block">حظر</string>
+    <string name="action_unblock">إلغاء الحظر</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_settings">الإعدادات</string>
+    <string name="cd_add_post">إضافة منشور جديد</string>
+    <string name="cd_add_story">إضافة ستوري جديدة</string>
+    <string name="cd_add_reel">إضافة ريلز جديد</string>
+    <string name="cd_like">إعجاب</string>
+    <string name="cd_comment">تعليق</string>
+    <string name="cd_change_avatar">تغيير الصورة الشخصية</string>
+    <string name="cd_dlack_logo">شعار Dlack</string>
+    <string name="cd_delete">حذف</string>
+    <string name="comments_title">التعليقات</string>
+    <string name="comments_hint">أضف تعليقاً...</string>
+    <string name="comments_empty">لا توجد تعليقات بعد. كن أول من يعلّق!</string>
+    <string name="create_post_title">منشور جديد</string>
+    <string name="create_story_title">إضافة ستوري</string>
+    <string name="create_reel_title">إضافة ريلز</string>
+    <string name="caption_hint">اكتب وصفاً أو فكرة...</string>
+    <string name="sound_hint">اسم الصوت أو المقطع...</string>
+</resources>
